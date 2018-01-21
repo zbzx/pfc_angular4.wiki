@@ -5,5 +5,5 @@
 
 1. ng build --prod --base-href https://zbzx.github.io/pfc_angular4/
 2. ngh 
-3. https://zbzx.github.o/pfc_angular4/
+3. https://zbzx.github.io/pfc_angular4/
 
