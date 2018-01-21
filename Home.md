@@ -1,5 +1,5 @@
 # Welcome to the pfc_angular4 wiki!
-## **** How to deploy
+### How to deploy
 
 ***
 
@@ -7,7 +7,7 @@
 2. ngh 
 3. https://zbzx.github.io/pfc_angular4/
 
-## What You need
+### What You need
 ghpages module in addition to npm and angular-cli
 
 npm install -g angular-cli-ghpages
