@@ -9,5 +9,6 @@
 
 ### What You need
 ghpages module in addition to npm and angular-cli
-
 npm install -g angular-cli-ghpages
+
+4. Sprint Boot and Jetty on server side
