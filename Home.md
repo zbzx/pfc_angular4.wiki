@@ -1,5 +1,5 @@
 # Welcome to the pfc_angular4 wiki!
-### How to deploy
+### How to deploy and integrate
 
 ***
 
@@ -12,6 +12,8 @@ What You need
 ghpages module in addition to npm and angular-cli
 
 npm install -g angular-cli-ghpages
+
+resource would be available at https://zbzx.github.io/pfc_angular4/
 
 4. Sprint Boot with embedded TOMCAT/Jetty/Undertow on server side
 5. Integrate SpringBoot server and Angular 4 client
