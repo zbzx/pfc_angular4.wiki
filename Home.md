@@ -7,9 +7,10 @@
 2. ngh 
 3. https://zbzx.github.io/pfc_angular4/
 
-**What You need**
+What You need
 
 ghpages module in addition to npm and angular-cli
+
 npm install -g angular-cli-ghpages
 
 4. Sprint Boot with embedded TOMCAT/Jetty/Undertow on server side
