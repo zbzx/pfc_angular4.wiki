@@ -13,6 +13,6 @@ npm install -g angular-cli-ghpages
 
 4. Sprint Boot with embedded TOMCAT/Jetty/Undertow on server side
 
-5. Deployment Spring Boot server with angular4 client:
+5. Deployment of Spring Boot server with angular4 client:
 – Manually copy all files from dist folder to /src/main/resources/static folder of SpringBoot server project.
 – Using Maven plugin to copy all files from dist folder to /src/main/resources/static folder of SpringBoot server project.
