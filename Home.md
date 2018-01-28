@@ -12,3 +12,7 @@ ghpages module in addition to npm and angular-cli
 npm install -g angular-cli-ghpages
 
 4. Sprint Boot and Jetty on server side
+
+There 2 approaches to deployment Spring Boot server with angular4 client:
+– Manually copy all files from dist folder to /src/main/resources/static folder of SpringBoot server project.
+– Using Maven plugin to copy all files from dist folder to /src/main/resources/static folder of SpringBoot server project.
